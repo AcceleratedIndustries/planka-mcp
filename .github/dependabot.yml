@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: weekly }
+    # Actions are pinned to commit SHAs; Dependabot moves the SHA and the version comment together.
+    groups:
+      actions:
+        patterns: ["*"]
+    # Wait a week before proposing a new release: most malicious releases are pulled within days.
+    cooldown:
+      default-days: 7
