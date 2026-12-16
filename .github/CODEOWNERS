@@ -1,0 +1,16 @@
+# Changes to these paths can make CI, an editor or a coding agent run code, or
+# change what gets installed. GitHub requests a review from the owner on each
+# line; with "Require review from Code Owners" in branch protection it is required.
+
+/.github/               @WilliamAppleton
+/.claude/               @WilliamAppleton
+/.gemini/               @WilliamAppleton
+/.cursor/               @WilliamAppleton
+/.vscode/               @WilliamAppleton
+/.mcp.json              @WilliamAppleton
+CLAUDE.md               @WilliamAppleton
+AGENTS.md               @WilliamAppleton
+SKILL.md                @WilliamAppleton
+
+/Cargo.toml             @WilliamAppleton
+/Cargo.lock             @WilliamAppleton

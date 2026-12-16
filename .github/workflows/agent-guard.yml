@@ -1,0 +1,22 @@
+name: agent-guard
+
+# Fails when a change could make a coding agent, an editor or CI run code nobody
+# reviewed: agent hooks, open-folder tasks, scripts hidden under .github/, unpinned
+# actions, known malware indicators. See .github/agent-guard.sh.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: bash .github/agent-guard.sh
